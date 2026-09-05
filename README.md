@@ -36,7 +36,7 @@ The main objectives of this project are:
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 ### MNIST Handwritten Digit Dataset
 
@@ -60,7 +60,7 @@ from tensorflow.keras.datasets import mnist
 
 ---
 
-## 🧠 What is LeNet?
+## What is LeNet?
 
 **LeNet-5** is a classic CNN architecture developed by Yann LeCun and colleagues for handwritten digit recognition.
 
@@ -92,7 +92,7 @@ The exact implementation may vary depending on the Keras architecture used in th
 
 ---
 
-## 🏗️ Main Components of LeNet
+## Main Components of LeNet
 
 ### 1. Input Layer
 
@@ -177,7 +177,7 @@ The final layer produces predictions for the **10 MNIST digit classes**.
 
 ---
 
-## 🔄 CNN Workflow
+## CNN Workflow
 
 The overall workflow is:
 
@@ -209,7 +209,7 @@ Digit Classification
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 * **Python**
 * **TensorFlow**
@@ -221,7 +221,7 @@ Digit Classification
 
 ---
 
-## 🔑 Key Concepts Covered
+## Key Concepts Covered
 
 ### Convolution
 
@@ -253,7 +253,7 @@ Uses extracted features for final classification.
 
 ---
 
-## 🧩 Why LeNet is Important
+## Why LeNet is Important
 
 Although LeNet is a relatively small and old CNN architecture, it is extremely important for understanding modern computer vision models.
 
@@ -275,7 +275,7 @@ Understanding this basic pipeline makes it easier to learn more advanced archite
 
 ---
 
-## ⚖️ LeNet-Style CNN vs Traditional Neural Network
+## LeNet-Style CNN vs Traditional Neural Network
 
 | Feature              | Traditional ANN                     | CNN / LeNet                 |
 | -------------------- | ----------------------------------- | --------------------------- |
@@ -287,7 +287,7 @@ Understanding this basic pipeline makes it easier to learn more advanced archite
 
 ---
 
-## 🧪 Practical Learning
+## Practical Learning
 
 This project helps develop an intuitive understanding of how a CNN transforms an image through different stages.
 
@@ -311,7 +311,7 @@ The network gradually transforms raw pixel information into useful representatio
 
 ---
 
-## 🚀 Possible Improvements
+## Possible Improvements
 
 This project can be extended by:
 
@@ -329,7 +329,7 @@ This project can be extended by:
 
 ---
 
-## 📚 Key Takeaway
+## Key Takeaway
 
 LeNet provides a simple and powerful way to understand the core idea behind **Convolutional Neural Networks**.
 
@@ -341,6 +341,6 @@ By implementing LeNet on MNIST, this project builds a strong foundation for unde
 
 ---
 
-## 👨‍💻 Project Purpose
+## Project Purpose
 
 This project is part of my hands-on **Deep Learning and Computer Vision learning journey**, where I implement important neural-network architectures practically to strengthen my understanding of how CNNs process and classify images.
